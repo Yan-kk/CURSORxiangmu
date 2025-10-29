@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI保险助手</title>
+    <link rel="stylesheet" href="ai_assistant_style.css">
+</head>
+<body>
+    <!-- 主容器 -->
+    <div class="ai-container">
+        <!-- 顶部问候语 -->
+        <div class="greeting">
+            你好，有什么可以帮您?
+        </div>
+        
+        <!-- 搜索栏 -->
+        <div class="search-bar">
+            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/>
+                <path d="M16 16 L21 21" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <input type="text" placeholder="搜索问题或输入指令...">
+        </div>
+        
+        <!-- 最近搜索 -->
+        <div class="section recent-section">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="icon-clock" width="20" height="20" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9" stroke="white" stroke-width="2" fill="none"/>
+                        <path d="M12 6 L12 12 L16 14" stroke="white" stroke-width="2" fill="none"/>
+                        <path d="M16 8 L18 6" stroke="white" stroke-width="2"/>
+                    </svg>
+                    <span>最近搜索</span>
+                </div>
+                <div class="clear-btn">
+                    <span>清空</span>
+                    <svg class="icon-trash" width="16" height="16" viewBox="0 0 24 24">
+                        <rect x="5" y="8" width="14" height="14" rx="1" stroke="white" stroke-width="2" fill="none"/>
+                        <path d="M9 5 L9 3 L15 3 L15 5 M3 8 L21 8" stroke="white" stroke-width="2"/>
+                        <path d="M10 12 L10 18 M14 12 L14 18" stroke="white" stroke-width="2"/>
+                    </svg>
+                </div>
+            </div>
+            
+            <div class="search-tags">
+                <div class="tag-row">
+                    <button class="search-tag">哪些保单要到期了</button>
+                    <button class="search-tag">高血压能理赔吗</button>
+                </div>
+                <div class="tag-row">
+                    <button class="search-tag">理赔问题</button>
+                    <button class="search-tag">xx保单保障范围</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 智能分析 -->
+        <div class="section analysis-section">
+            <div class="section-header">
+                <div class="section-title">
+                    <svg class="icon-bulb" width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M12 2 L15 8 L22 9 L17 14 L18 21 L12 18 L6 21 L7 14 L2 9 L9 8 Z" fill="white"/>
+                    </svg>
+                    <span>智能分析</span>
+                </div>
+            </div>
+            
+            <div class="analysis-cards">
+                <button class="analysis-card">
+                    <svg class="card-icon" width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M12 2 L12 8 M12 8 Q12 12 8 12 Q12 12 12 16 Q12 12 16 12 Q12 12 12 8" stroke="white" stroke-width="2" fill="none"/>
+                        <circle cx="12" cy="19" r="2" fill="white"/>
+                    </svg>
+                    <span>保险购买建议</span>
+                </button>
+                
+                <button class="analysis-card">
+                    <svg class="card-icon" width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M12 2 L12 8 M12 8 Q12 12 8 12 Q12 12 12 16 Q12 12 16 12 Q12 12 12 8" stroke="white" stroke-width="2" fill="none"/>
+                        <circle cx="12" cy="19" r="2" fill="white"/>
+                    </svg>
+                    <span>理赔流程预演练</span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- DeepSeek 推广 -->
+        <div class="deepseek-section">
+            <div class="deepseek-content">
+                <div class="deepseek-title">DeepSeek与其他AI助手有何不同?</div>
+                <div class="deepseek-desc">
+                    DeepSeek采用先进的深度学习算法，专注于保险领域的智能分析，为您提供更精准、更专业的保险咨询服务...
+                </div>
+            </div>
+            <button class="deepseek-btn">
+                <svg class="arrow-icon" width="24" height="24" viewBox="0 0 24 24">
+                    <path d="M9 6 L15 12 L9 18" stroke="white" stroke-width="2" fill="none"/>
+                </svg>
+                <svg class="lightning-icon" width="16" height="16" viewBox="0 0 24 24">
+                    <path d="M13 2 L3 14 L12 14 L11 22 L21 10 L12 10 L13 2 Z" fill="#A855F7"/>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- 返回按钮 -->
+        <button class="back-btn" onclick="window.history.back()">
+            <svg width="24" height="24" viewBox="0 0 24 24">
+                <path d="M15 6 L9 12 L15 18" stroke="white" stroke-width="2" fill="none"/>
+            </svg>
+        </button>
+    </div>
+    
+    <script src="ai_assistant_script.js"></script>
+</body>
+</html>
+
